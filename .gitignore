@@ -1,0 +1,28 @@
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large datasets and model artifacts
+# IMPORTANT: GitHub rejects files > 100MB
+creditcard.csv
+data_prepared/
+models/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
