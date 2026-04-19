@@ -1,5 +1,7 @@
 # 🛡️ FraudShield: Machine Learning Credit Card Fraud Detection Pipeline
 
+**[🔴 Live App Demo Available Here](https://fraudshield-cj87tvlkhjihoj3cwh4wag.streamlit.app/)**
+
 An advanced, production-ready machine learning pipeline for credit card fraud detection. This project demonstrates industry best practices for handling **extreme class imbalance** (0.17% fraud) and goes beyond standard metrics by focusing heavily on **Business Financial impact and Threshold Optimization**.
 
 This project features a meticulously designed, interactive **Streamlit Dashboard** that visualizes data topologies, translates ML metrics (Precision/Recall) into actionable corporate ROI, and simulates live inference against transaction payloads.
