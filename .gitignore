@@ -21,8 +21,8 @@ __pycache__/
 # Large datasets and model artifacts
 # IMPORTANT: GitHub rejects files > 100MB
 creditcard.csv
-data_prepared/
-models/
+data_prepared/*.csv
+models/*.csv
 
 # Notebook checkpoints
 .ipynb_checkpoints/
